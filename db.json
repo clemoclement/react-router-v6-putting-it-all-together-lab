@@ -119,6 +119,34 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Clement Kipngetich",
+      "bio": " ran for 63 episodes, it relied on a rotating team of television and film",
+      "movies": [
+        {
+          "id": "e4739f57-46d9-46f8-9ca0-a0761e51485f",
+          "title": "Power ",
+          "time": 59,
+          "genres": [
+            "Action"
+          ]
+        }
+      ],
+      "id": "KqW2TFhIXwk"
+    },
+    {
+      "name": "Clement Kipngetich",
+      "bio": " ran for 63 episodes, it relied on a rotating team of television and film",
+      "movies": [],
+      "id": "w2Gt8dYgzx8"
+    },
+    {
+      "name": "Clement Kipngetich",
+      "bio": " ran for 63 episodes, it relied on a rotating team of television and film",
+      "movies": [],
+      "id": "eSYPte2DGZk"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
